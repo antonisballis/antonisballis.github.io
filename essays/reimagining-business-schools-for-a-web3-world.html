@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reimagining Business Schools for a Web3 World · Antonis Ballis</title>
+<meta name="description" content="What fintech and Web3 mean for how business schools design, teach and update their finance curricula.">
+<meta name="author" content="Antonis Ballis">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reimagining Business Schools for a Web3 World">
+<meta property="og:description" content="What fintech and Web3 mean for how business schools design, teach and update their finance curricula.">
+<meta property="og:url" content="https://antonisballis.com/essays/reimagining-business-schools-for-a-web3-world.html">
+<meta property="og:image" content="https://antonisballis.com/photo.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@antonisballis">
+<link rel="canonical" href="https://antonisballis.com/essays/reimagining-business-schools-for-a-web3-world.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%276%27%20fill%3D%27%23000%27/%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20text-anchor%3D%27middle%27%20font-family%3D%27Georgia%2CTimes%20New%20Roman%2Cserif%27%20font-size%3D%2732%27%20font-weight%3D%27700%27%20fill%3D%27%23fff%27%3EAB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: quiet academic homepage, black on white, nothing decorative
+IDEA: a well-set CV page
+PICTURE: none; the type and the lists are the page
+COLOUR and TYPE: white ground, black ink, grey only for secondary lines; Source Serif 4
+LAYOUT: white top bar and white bottom bar with underlined black links; one narrow column
+*/
+:root{color-scheme:light;--bg:#fff;--ink:#000;--mute:#555;--rule:#e5e5e5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif;overflow-x:clip}
+a{color:var(--ink);text-decoration:none;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration:underline}
+a.b{font-weight:600}
+.totop{font-size:14px;letter-spacing:.06em;padding:6px 0}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* top and bottom bars */
+:root{--col:940px;--pad:max(4vw,16px)}
+.bar{background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;padding:14px max(var(--pad),calc((100% - var(--col))/2))}
+header.bar{position:sticky;top:0;z-index:10;border-bottom:1px solid var(--rule)}
+footer.bar{border-top:1px solid var(--rule);margin-top:56px;font-size:15px}
+.name{font-weight:600;text-decoration:none;letter-spacing:.01em}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:nowrap;gap:6px 18px;white-space:nowrap}
+header nav{overflow-x:auto;scrollbar-width:none;max-width:100%}
+header nav::-webkit-scrollbar{display:none}
+nav a{font-size:13.5px;letter-spacing:.05em;display:inline-block;padding:6px 0;text-decoration:none}
+nav a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.brand{display:flex;flex-direction:column;line-height:1.25}
+.tagline{font-size:14px;font-style:italic;color:var(--mute)}
+
+/* content */
+main{max-width:calc(var(--col) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+section{padding-top:56px}
+h1{font-size:40px;line-height:1.1;font-weight:600;margin:0 0 6px}
+h2{font-size:15px;letter-spacing:.1em;font-weight:600;margin:0 0 22px;padding-bottom:8px;border-bottom:1px solid var(--ink)}
+.role{margin:0 0 22px;color:var(--mute)}
+.role a{color:inherit}
+.role a:hover{color:var(--ink)}
+p{margin:0 0 16px}
+.portrait{float:right;width:170px;height:auto;margin:6px 0 16px 32px;display:block}
+#about::after{content:"";display:table;clear:both}
+.interests{margin:0 0 16px;padding-left:20px}
+.interests li{margin-bottom:2px}
+.interests li::marker{color:#999;font-size:.7em}
+
+.paper{margin:0 0 26px}
+.paper .t{font-weight:600}
+.paper .t a{text-decoration:none}
+.paper .t a:hover{text-decoration:underline;text-decoration-thickness:1px}
+.paper .meta{color:var(--mute);font-size:16px}
+.paper .meta i{color:var(--ink)}
+.plinks{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:4px;font-size:12.5px;line-height:1.4}
+.plinks button,.plinks a,.plinks > span{font:inherit;letter-spacing:inherit;color:var(--mute);background:none;border:0;padding:4px 0;cursor:pointer;text-decoration:none}
+.plinks button .sign{display:inline-block;width:1em;text-align:center;margin-right:2px;transition:transform .15s}
+.plinks button[aria-expanded=true] .sign{transform:rotate(90deg)}
+@media(prefers-reduced-motion:reduce){.plinks button .sign{transition:none}}
+.plinks button:hover,.plinks a:hover,.plinks button[aria-expanded=true]{color:var(--ink)}
+.plinks button:hover,.plinks a:hover{text-decoration:underline;text-underline-offset:3px}
+.plinks button:focus-visible,.plinks a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.plinks > span{color:#aaa;cursor:default}
+.absbody{margin:8px 0 0;font-size:16px;line-height:1.55}
+.absbody[hidden]{display:none}
+.absbody .ph{color:var(--mute);font-style:italic}
+.year{font-size:14px;letter-spacing:.08em;color:var(--mute);margin:30px 0 14px}
+.year:first-of-type{margin-top:0}
+
+.plain{list-style:none;padding:0;margin:0}
+.plain li{margin-bottom:10px}
+.courses li{display:flex;gap:16px}
+.courses .code{flex:none;width:5.5em;color:var(--mute)}
+.note{color:var(--mute);font-size:15px;font-style:italic}
+address{font-style:normal;margin:0 0 16px}
+.copy{color:var(--mute)}
+
+@media(max-width:600px){
+  h1{font-size:32px}
+  .portrait{float:none;width:140px;margin:0 0 20px}
+  header nav ul{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:0 22px}
+  footer nav ul{gap:2px 16px}
+  header nav a{font-size:13px;letter-spacing:.04em;padding:4px 0}
+  footer nav ul{flex-wrap:wrap}
+  .bar{justify-content:flex-start}
+}
+.essay{max-width:680px;margin:0 auto;padding:56px 0 0}
+.essay h1{font-size:36px;line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.essay .date{color:var(--mute);font-size:15px;margin:0 0 32px}
+.essay p{font-size:18px;line-height:1.7;margin:0 0 20px}
+.essay .sig{margin-top:36px;padding-top:16px;border-top:1px solid var(--rule);color:var(--mute);font-size:15px}
+.essay .sig p{font-size:15px;margin:0 0 6px}
+.back{display:inline-block;margin-bottom:28px;font-size:14px;letter-spacing:.06em;color:var(--mute)}
+@media(max-width:600px){.essay h1{font-size:28px}.essay p{font-size:17px}}
+</style>
+</head>
+<body id="top">
+
+<header class="bar">
+  <div class="brand">
+    <a class="name" href="../#about">Antonis Ballis</a>
+    <span class="tagline">Notes on new money and old institutions</span>
+  </div>
+  <nav aria-label="Sections">
+    <ul>
+      <li><a href="../#about">ABOUT</a></li>
+      <li><a href="../#working-papers">WORKING PAPERS</a></li>
+      <li><a href="../#publications">PUBLICATIONS</a></li>
+      <li><a href="../#essays">ESSAYS</a></li>
+      <li><a href="../#teaching">TEACHING</a></li>
+      <li><a href="../#media">MEDIA</a></li>
+      <li><a href="../#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<article class="essay">
+  <a class="back" href="../#essays">← ALL ESSAYS</a>
+  <h1>Reimagining Business Schools for a Web3 World</h1>
+  <p class="date"><time datetime="2026-01-14">January 2026</time></p>
+  <p>In recent years, financial technology (fintech) and Web3 innovations have fundamentally reshaped finance far beyond early twenty-first-century expectations. Blockchain-driven solutions, decentralized finance (DeFi), widespread tokenisation of real-world assets (RWAs), yield-bearing stablecoins, and digital currencies have transitioned from niche experiments to core infrastructure powering institutional payments, collateral management, and everyday transactions. As these technologies mature, with institutional adoption surging and regulatory frameworks providing greater clarity, universities bear a critical responsibility and opportunity to equip the next generation of graduates for a financial landscape defined by advanced digital infrastructures, AI-augmented transactions, algorithm-driven markets, and enhanced consumer and institutional empowerment. To fully integrate fintech and Web3, business schools must re-envision curriculum structure, delivery, and content.</p>
+  <p>The foundational step remains blending traditional finance with digital advancements. Core concepts like macroeconomic theory, asset pricing, quantitative modelling, and regulatory frameworks for banking and capital markets are indispensable. Yet they must now integrate deeply with blockchain fundamentals, smart contracts, consensus mechanisms, and the evolving mechanics of trust, risk, and value transfer in decentralised systems where encryption and distributed ledgers increasingly supplant traditional intermediaries.</p>
+  <p>Building on this base, curricula should prioritise practical experimentation over rote learning. With innovation accelerating, universities must offer hands-on environments such as dedicated fintech and blockchain labs. Students should code smart contracts, design tokenisation strategies for RWAs, simulate decentralised exchanges or on-chain lending protocols, evaluate yield-bearing stablecoins, and explore AI-agent integrations for automated financial decisions. These experiences build technical confidence, creativity, and adaptability essential in a fast-evolving sector now seeing real institutional capital flows into DeFi and tokenised markets.</p>
+  <p>The interdisciplinary essence of fintech and Web3 has only intensified. These fields intersect computer science, economics, law, ethics, sociology, and emerging areas like AI governance. Cross-departmental collaboration is vital: finance students partnering with IT peers on secure protocols, law students examining evolving global regulations (for example, US stablecoin frameworks or EU MiCA implementations), and ethics discussions on AI bias in algorithmic trading or environmental impacts of blockchain scaling solutions. This fosters holistic problem-solving, recognising that finance&#x27;s future balances profit, technical feasibility, social equity, consumer protection, and jurisdiction-specific rules.</p>
+  <p>Industry partnerships remain indispensable for relevance. Start-ups, banks issuing stablecoins or tokenising assets, consultancies navigating distributed ledger complexities, and major players advancing RWA platforms provide cutting-edge insights. Guest lectures, workshops, mentorships, internships, and co-developed projects with fintech firms or blockchain protocols expose students to commercial realities, regulatory navigation, and institutional adoption trends.</p>
+  <p>Any forward-looking programme must rigorously address ethics, security, and regulation. Fintech and Web3 deliver efficiency, inclusion, and innovation, but also risks like data privacy breaches, algorithmic manipulation, market fragmentation in stablecoins, and sustainability concerns in certain consensus models. Educators should incorporate case studies of breaches, debates on yield-bearing stablecoins and regulated digital assets, analyses of landmark regulations (for example, the US GENIUS Act establishing stablecoin standards), and discussions on balancing innovation with consumer safeguards, market stability, and equitable prosperity amid cross-border capabilities.</p>
+  <p>Curriculum relevance demands ongoing evolution, not a one-off update. Continuous feedback from students, alumni, employers, and advisory boards, now including institutional players in tokenised markets, helps spot gaps and trends like agentic AI in payments or privacy-focused DeFi protocols. Flexible designs, such as annually refreshed electives on RWAs, institutional DeFi, or AI-finance intersections, keep content current. Short certifications for alumni and professionals extend impact beyond degree programmes.</p>
+  <p>Ultimately, embedding fintech and Web3 into business education requires challenging traditional models. Institutions must champion technical literacy alongside financial theory, welcome input from technologists, policymakers, entrepreneurs, and regulators, and stay agile amid a digital economy&#x27;s rapid shifts, including mainstream stablecoin adoption and tokenised asset growth. By doing so, universities equip graduates with the skills and mindset needed to succeed in an increasingly digital financial services industry. At the same time, they position themselves at the forefront of evolving business education to meet the demands of a technology-driven economy.</p>
+  <div class="sig">
+    <p>Antonis Ballis is Associate Professor in Financial Technology and Programme Director of the MSc Financial Technology at Aston Business School, Aston University.</p>
+    <p>First published on <a href="https://x.com/antonisballis/status/2011410566187757686">X</a>.</p>
+  </div>
+</article>
+</main>
+
+<footer class="bar">
+  <span class="copy">© 2026 Antonis Ballis · Aston Business School</span>
+  <a class="totop" href="#top">BACK TO TOP ↑</a>
+</footer>
+</body>
+</html>
